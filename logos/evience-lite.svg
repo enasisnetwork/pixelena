@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="156" viewBox="0 0 630 156"
+     role="img" fill="black">
+  <title>Evience logo</title>
+  <g transform="translate(18.0000 49.1575) scale(1.5590551)">
+    <g transform="translate(0 0)">
+      <path d="M8 0H46L54 8V35H15V39L20 45H45L54 39V51L46 58H8L0 50V8ZM15 15V24H39V15L36 12H18Z" fill-rule="evenodd"/>
+    </g>
+    <g transform="translate(60 0)">
+      <path d="M0 0H16L29 39L42 0H58L37 58H21Z" fill-rule="evenodd"/>
+    </g>
+    <g transform="translate(125 0)">
+      <path d="M0 0H15V58H0Z" fill-rule="evenodd"/>
+      <path d="M0 -21H15V-9H0Z" fill="#66FFCC"/>
+    </g>
+    <g transform="translate(149 0)">
+      <path d="M8 0H46L54 8V35H15V39L20 45H45L54 39V51L46 58H8L0 50V8ZM15 15V24H39V15L36 12H18Z" fill-rule="evenodd"/>
+    </g>
+    <g transform="translate(211 0)">
+      <path d="M0 0H15V6L21 0H43L51 8V58H36V18L32 14H22L15 21V58H0Z" fill-rule="evenodd"/>
+    </g>
+    <g transform="translate(269 0)">
+      <path d="M8 0H42L51 8V19H36V16L33 13H19L15 17V41L19 45H33L36 42V39H51V50L42 58H8L0 50V8Z" fill-rule="evenodd"/>
+    </g>
+    <g transform="translate(327 0)">
+      <path d="M8 0H46L54 8V35H15V39L20 45H45L54 39V51L46 58H8L0 50V8ZM15 15V24H39V15L36 12H18Z" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>
