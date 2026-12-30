@@ -51,25 +51,16 @@
 
     <!-- content -->
     <h1>Current Palette</h1>
-    <div id="palette_legacy"></div>
+    <div id="palette1"></div>
     <br>
-    <h1>Future Palette</h1>
-    <div id="palette_future1"></div>
-    <br>
-    <div id="palette_future2"></div>
+    <div id="palette2"></div>
+    <!-- content -->
+
+    <!-- palette -->
     <script>
 
 
-      let PALETTE_LEGACY = {
-        'GRAY': ['E9E9E9', 'B7B7B7', '888888', '5B5B5B', '2C2C2C', '181818'],
-        'RED': ['FF6666', 'CC3333', '990000', '660000', '330000', '1A0A0A'],
-        'YELLOW': ['FFFF66', 'CCCC33', '999900', '666600', '333300', '1A1A0A'],
-        'GREEN': ['66FF66', '33CC33', '009900', '006600', '003300', '0A1A0A'],
-        'TEAL': ['66FFFF', '33CCCC', '009999', '006666', '003333', '0A1A1A'],
-        'BLUE': ['089BD8', '0875A4', '065C81', '04415B', '032F42', '021822'],
-        'PINK': ['FF00CC', 'CC00A3', '8F0072', '660052', '3D0031', '200019']};
-
-      let PALETTE_FUTURE1 = {
+      let PALETTE1 = {
         'RED 1L': ['FF6666', 'CD0909', '960E0E', '680F0F', '320A0A', '1A0707'],
         'GREN 1L': ['66FF66', '09CD09', '0E960E', '0F680F', '0A320A', '071A07'],
         'BLUE 1L': ['6666FF', '0909CD', '0E0E96', '0F0F68', '0A0A32', '07071A'],
@@ -84,7 +75,7 @@
         'TURQ 1L': ['66FFCC', '09CD8C', '0E9669', '0F684A', '0A3224', '071A13'],
         'GOLD': ['FFCC00', '937706', '6B580A', '4A3E0B', '231E07', '121005']};
 
-      let PALETTE_FUTURE2 = {
+      let PALETTE2 = {
         'RED 1D': ['AA0000', '610404', '470606', '310707', '170505', '0C0303'],
         'GREN 1D': ['00AA00', '046104', '064706', '073107', '051705', '030C03'],
         'BLUE 1D': ['0000AA', '040461', '060647', '070731', '050517', '03030C'],
@@ -154,17 +145,16 @@
 
 
 
-      $('#palette_legacy').html(
-        palette(PALETTE_LEGACY));
+      $('#palette1').html(
+        palette(PALETTE1));
 
-      $('#palette_future1').html(
-        palette(PALETTE_FUTURE1));
-
-      $('#palette_future2').html(
-        palette(PALETTE_FUTURE2));
+      $('#palette2').html(
+        palette(PALETTE2));
 
 
     </script>
+    <!-- palette -->
+
 
   </body>
 </html>
