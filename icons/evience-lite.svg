@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -12 70 70"
-     width="442" height="442" fill="black">
-  <title>Evience</title>
-  <path fill-rule="evenodd"
-        d="M8 0H46L54 8V35H15V39L20 45H45L54 39V51L46 58H8L0 50V8Z
-           M15 15V24H39V15L36 12H18Z"/>
-  <rect fill="#66FFCC" x="53" y="-12" width="15" height="12"/>
-</svg>
